@@ -23,7 +23,7 @@ Standalone engineering implementation for **Kaggle House Prices - Advanced Regre
    - Extracted lifecycle aging variables (`HouseAge` since construction, `RemodAge` since remodeling) alongside the nonlinear overall quality × log-area interaction feature `Qual_x_TotalSF`.
 2. **Heterogeneous Synergy Between Robust Regularized Linear Regression and Nonlinear Tree Models**:
    - Trained 10-fold Ridge regression using outlier-resilient `RobustScaler` (robust to extreme luxury-home outliers) paired with sparse one-hot encoding;
-   - Concurrently trained leaf-constrained, low-complexity gradient boosted trees in the log-transformed target space ($\log(1 + \text{SalePrice})$), blending error-orthogonal linear smoothing with higher-order piecewise splits via weighted averaging and inverse transformation.
+   - Concurrently trained leaf-constrained, low-complexity gradient boosted trees in the log-transformed target space $\log(1 + \text{SalePrice})$, blending error-orthogonal linear smoothing with higher-order piecewise splits via weighted averaging and inverse transformation.
 
 ---
 
